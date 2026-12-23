@@ -1,0 +1,15 @@
+{
+  "name": "Mon QR Code",
+  "short_name": "QR Code",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#B784D7",
+  "theme_color": "#B784D7",
+  "icons": [
+    {
+      "src": "qrcode.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
